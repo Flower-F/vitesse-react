@@ -1,3 +1,5 @@
+
+
 # Vitesse React
 
 It is a copy of [Vitesse](https://github.com/antfu/vitesse), but it uses React. All configs are kept up to date.
@@ -40,4 +42,5 @@ If you prefer to do it manually with the cleaner git history
 npx degit flower-f/vitesse-react xxx
 cd xxx
 pnpm install
+pnpm dev
 ```
